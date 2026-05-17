@@ -38,7 +38,6 @@ class _TaskDetailScreenState extends State<TaskDetailScreen> {
       backgroundColor: Theme.of(context).brightness == Brightness.dark ? AppTheme.darkSurface : AppTheme.surface,
       body: CustomScrollView(
         slivers: [
-          // Hero header
           SliverAppBar(
             expandedHeight: 220,
             pinned: true,
@@ -80,7 +79,6 @@ class _TaskDetailScreenState extends State<TaskDetailScreen> {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  // Title & status
                   Row(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
@@ -107,12 +105,9 @@ class _TaskDetailScreenState extends State<TaskDetailScreen> {
 
                   const SizedBox(height: 20),
 
-                  // Info cards
                   _infoGrid(task),
 
                   const SizedBox(height: 20),
-
-                  // Volunteer progress
                   Container(
                     padding: const EdgeInsets.all(16),
                     decoration: BoxDecoration(
@@ -163,7 +158,6 @@ class _TaskDetailScreenState extends State<TaskDetailScreen> {
 
                   const SizedBox(height: 20),
 
-                  // Description
                   Text(
                     'About this Task',
                     style: TextStyle(

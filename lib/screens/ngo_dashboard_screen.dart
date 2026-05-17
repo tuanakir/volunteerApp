@@ -86,7 +86,6 @@ class _NgoDashboardScreenState extends State<NgoDashboardScreen> with SingleTick
                       ],
                     ),
                     const SizedBox(height: 20),
-                    // Stats
                     Row(
                       children: [
                         Expanded(child: _statCard('${myTasks.length}', 'Total Tasks', Icons.task_alt, AppTheme.primary)),

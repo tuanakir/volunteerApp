@@ -53,7 +53,6 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
             onPageChanged: (i) => setState(() => _currentPage = i),
             itemBuilder: (_, i) => _buildPage(_pages[i]),
           ),
-          // Bottom controls
           Positioned(
             left: 0, right: 0, bottom: 0,
             child: Container(
@@ -67,7 +66,6 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
               ),
               child: Column(
                 children: [
-                  // Dots
                   Row(
                     mainAxisAlignment: MainAxisAlignment.center,
                     children: List.generate(

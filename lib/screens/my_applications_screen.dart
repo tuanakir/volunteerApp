@@ -68,7 +68,6 @@ class _MyApplicationsScreenState extends State<MyApplicationsScreen> with Single
                   ),
                   const SizedBox(height: 16),
 
-                  // Summary row
                   if (apps.isNotEmpty) ...[
                     Row(
                       children: [
@@ -131,7 +130,6 @@ class _MyApplicationsScreenState extends State<MyApplicationsScreen> with Single
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                // Task info
                 Container(
                   padding: const EdgeInsets.all(14),
                   decoration: BoxDecoration(

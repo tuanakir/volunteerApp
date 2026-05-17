@@ -36,8 +36,7 @@ class FavoritesScreen extends StatelessWidget {
                       context,
                       MaterialPageRoute(builder: (_) => TaskDetailScreen(taskId: favoriteTasks[i].id)),
                     ).then((_) {
-                      // MainNavScreen üstünde state tutulduğu için favori değişince
-                      // ana ekran zaten güncelleniyor, burada ek setState gerekmez.
+                      
                     });
                   },
                 );

@@ -41,7 +41,6 @@ class TaskCard extends StatelessWidget {
           crossAxisAlignment: CrossAxisAlignment.start,
 
           children: [
-            // HEADER
             Container(
               padding: const EdgeInsets.all(16),
 
@@ -109,8 +108,6 @@ class TaskCard extends StatelessWidget {
                 ],
               ),
             ),
-
-            // BODY
             Padding(
               padding: const EdgeInsets.all(16),
 

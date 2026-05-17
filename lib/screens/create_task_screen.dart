@@ -98,7 +98,6 @@ class _CreateTaskScreenState extends State<CreateTaskScreen> {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              // Emoji picker
               Text('Task Icon', style: TextStyle(fontSize: 13, fontWeight: FontWeight.w600, color: textColor)),
               const SizedBox(height: 10),
               SingleChildScrollView(

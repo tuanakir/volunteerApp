@@ -161,7 +161,6 @@ class _ProfileScreenState extends State<ProfileScreen> {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  // Stats
                   if (!isOrg) ...[
                     Row(
                       children: [

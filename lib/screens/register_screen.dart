@@ -29,7 +29,7 @@ class _RegisterScreenState extends State<RegisterScreen> {
   bool _loading = false;
   bool _googleLoading = false;
   bool _obscure = true;
-  int _step = 0; // 0=basic, 1=details
+  int _step = 0; 
 
   @override
   void dispose() {
@@ -218,7 +218,6 @@ class _RegisterScreenState extends State<RegisterScreen> {
             style: TextStyle(fontSize: 15, color: subColor)),
         const SizedBox(height: 28),
 
-        // Role selector
         Row(children: [
           Expanded(child: _roleCard(UserRole.volunteer, '👤', 'Volunteer', 'Apply for tasks')),
           const SizedBox(width: 12),
@@ -377,7 +376,6 @@ class _RegisterScreenState extends State<RegisterScreen> {
                 if (v == null || v.trim().isEmpty) {
                   return 'Davet kodu zorunludur.';
                 }
-                // Geçerli kodların listesi
                 final validCodes = ['TOG-2026', 'CORBA-100', 'IKU-2026'];
                 if (!validCodes.contains(v.trim().toUpperCase())) {
                   return 'Geçersiz davet kodu. Lütfen platform yönetimiyle iletişime geçin.';
